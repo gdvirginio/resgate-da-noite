@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="src/styles/image-comparisons.css" />
     <link rel="stylesheet" href="src/styles/impactos.css" />
     <link rel="stylesheet" href="src/styles/solucoes.css">
+    <link rel="stylesheet" href="src/styles/publicacao.css">
     <link rel="stylesheet" href="src/styles/sobre-nos.css">
     <link rel="stylesheet" href="src/styles/footer.css">
     <link rel="stylesheet" href="src/styles/simulador.css">
@@ -739,6 +740,116 @@
   </div>
 </section>
 
+<!-- ARTIGO PUBLICADO & PREMIAÇÃO -->
+<section id="publicacao" class="reveal">
+  <div class="publicacao-container">
+    <div class="section-title-wrap">
+      <h2 class="section-title font-display">
+        ARTIGO PUBLICADO &amp; PREMIAÇÃO
+      </h2>
+    </div>
+
+    <div class="publicacao-dossier">
+      <article class="publicacao-artigo-col">
+        <h3 class="publicacao-titulo-artigo">
+          A Noite Está Sumindo: O Impacto da Poluição Luminosa na Saúde Humana e na Natureza
+        </h3>
+
+        <div class="publicacao-autores">
+          <p><strong>Autores:</strong> Gianluca Diogo Virginio e Ana Clara Fernandes</p>
+          <p><strong>Orientação:</strong> Prof.ª Bárbara de Castro Piauilino e Prof.ª Dr.ª Ana Beatriz Sicchieri Ziotti</p>
+          <p><strong>Instituição:</strong> Etec Doutora Ruth Cardoso — São Vicente (SP)</p>
+        </div>
+
+        <p class="publicacao-resumo">
+          Publicado oficialmente nos anais do congresso com levantamento amostral próprio (n=61): 59,0% dos participantes relatam baixa visibilidade das estrelas, 82,0% utilizam telas com frequência antes de dormir e 91,8% apoiam medidas de controle da poluição luminosa.
+        </p>
+
+        <div class="publicacao-doi-linha">
+          <span class="doi-prefixo">DOI</span>
+          <a
+            href="https://doi.org/10.66221/erg3dx54"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="doi-url"
+            title="Acessar registro DOI oficial na Crossref"
+            >https://doi.org/10.66221/erg3dx54</a
+          >
+        </div>
+
+        <div class="publicacao-acoes">
+          <a
+            href="https://doi.org/10.66221/erg3dx54"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pub-btn-primary"
+            title="Acessar publicação oficial via DOI"
+            >Acessar via DOI ↗</a
+          >
+          <a
+            href="https://periodicos.unisanta.br/COB/article/download/3728/3518"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pub-btn-secondary"
+            title="Baixar PDF oficial nos Anais do COBRIC"
+            >Baixar PDF</a
+          >
+          <a
+            href="https://periodicos.unisanta.br/COB/article/view/3728"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pub-btn-secondary"
+            title="Abrir página oficial nos Anais da UNISANTA"
+            >Anais UNISANTA</a
+          >
+        </div>
+
+        <div class="publicacao-citacao-box">
+          <div class="citacao-header">
+            <span class="citacao-titulo">Como citar (ABNT)</span>
+            <div class="citacao-controles">
+              <span id="statusCopiaCitacao" class="citacao-status" aria-live="polite"></span>
+              <button type="button" id="btnCopiarCitacao" class="btn-copiar-citacao">Copiar</button>
+            </div>
+          </div>
+          <p id="textoCitacaoABNT" class="citacao-texto">
+            VIRGINIO, Gianluca Diogo; FERNANDES, Ana Clara; PIAUILINO, Bárbara de Castro; ZIOTTI, Ana Beatriz Sicchieri. A noite está sumindo: o impacto da poluição luminosa na saúde humana e na natureza. Anais do Congresso Brasileiro de Iniciação Científica, Santos, v. 3, n. 1, p. 1369–1381, nov. 2026. ISSN 3086-2884. DOI: https://doi.org/10.66221/erg3dx54.
+          </p>
+        </div>
+      </article>
+
+      <aside class="publicacao-lateral" aria-label="Premiação e ficha bibliográfica">
+        <div class="premio-reconhecimento">
+          <p class="premio-colocacao">2º lugar na categoria Ensino Médio</p>
+          <h3 class="premio-nome">Prêmio Professora Nilza Pirilo Teixeira</h3>
+          <p class="premio-descricao">
+            Distinção concedida pelo 18º COBRIC (UNISANTA) em homenagem à Prof.ª Nilza Maria Pirilo Teixeira, cofundadora do Complexo Educacional Santa Cecília.
+          </p>
+        </div>
+
+        <dl class="publicacao-ficha">
+          <div class="ficha-linha">
+            <dt>Periódico</dt>
+            <dd>Anais do COBRIC (v. 3, n. 1, 2026)</dd>
+          </div>
+          <div class="ficha-linha">
+            <dt>Páginas e ISSN</dt>
+            <dd>p. 1369–1381 • ISSN 3086-2884</dd>
+          </div>
+          <div class="ficha-linha">
+            <dt>Publicação</dt>
+            <dd>22/11/2026</dd>
+          </div>
+          <div class="ficha-linha">
+            <dt>Licença do artigo</dt>
+            <dd>CC BY-NC-ND 4.0</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
 <!-- SEÇÃO SOBRE NÓS -->
 <section id="sobre-nos" class="reveal">
   <div class="sobre-container">
@@ -931,6 +1042,7 @@
     <script src="src/script/reveal.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script src="src/script/dashboard.js"></script>
+    <script src="src/script/publicacao.js"></script>
     <script>
       function toggleReferenciasDropdown() {
         var btn = document.getElementById('btnToggleReferencias');
